@@ -1,0 +1,9 @@
+{
+  "app_name": "GPower",
+  "developer": "SGalaxyAi",
+  "version": "1.0.0",
+  "description": "Android gaming configuration manager",
+  "platform": "Android",
+  "config_path": "configs/config.json",
+  "settings_path": "configs/settings.json"
+}
