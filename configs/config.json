@@ -1,0 +1,17 @@
+{
+  "app": "GPower",
+  "version": "1.0.0",
+  "developer": "SGalaxyAi",
+  "profiles": [
+    {
+      "name": "Balanced",
+      "description": "General Android gaming profile",
+      "enabled": true
+    },
+    {
+      "name": "Performance",
+      "description": "Performance guidance for supported devices",
+      "enabled": true
+    }
+  ]
+}
