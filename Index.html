@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPower | SGalaxyAi</title>
+<style>
+body {
+  margin: 0;
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 25px;
+}
+header { color: #00e5ff; }
+.card {
+  background: #151c29;
+  padding: 20px;
+  border-radius: 14px;
+  margin-top: 18px;
+}
+button {
+  background: #00c8ff;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>GPower</h1>
+<p>Powered by SGalaxyAi</p>
+</header>
+
+<div class="card">
+<h2>Gaming Profiles</h2>
+<p>Manage your Android gaming profiles.</p>
+<button onclick="showProfiles()">View Profiles</button>
+</div>
+
+<div class="card" id="profiles">
+<h3>Welcome to GPower</h3>
+<p>Your configuration dashboard is ready.</p>
+</div>
+
+<script>
+function showProfiles() {
+ document.getElementById("profiles").innerHTML =
+ "<h3>Available Profiles</h3><p>Balanced</p><p>Performance Guide</p>";
+}
+</script>
+</body>
+</html>
